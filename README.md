@@ -31,27 +31,6 @@ Esta es una configuración del plugin de minions "AxMinios". Esta configuración
 - ✅ Sistema de carga/combustible opcionales
 - ✅ Protección contra griefing con permisos
 
-## 🚀 Instalación
-
-### Paso 1: Descargar el Plugin
-Descarga `AxMinions.jar` desde BuiltByBit o tu source confiable.
-
-### Paso 2: Colocar los Archivos
-```
-1. Copia AxMinions.jar → plugins/
-2. Copia la carpeta AxMinions/Configution → plugins/AxMinions/
-3. Copia la carpeta DeluxeMenus → plugins/
-```
-
-### Paso 3: Configuración de Idioma
-- Para **ESPAÑOL**: Copia archivos de `AxMinions/Configution/ESP/`
-- Para **INGLÉS**: Copia archivos de `AxMinions/Configution/ENG/`
-
-### Paso 4: Reiniciar el Servidor
-```
-/reload confirm  (o reinicia manualmente)
-```
-
 ## 📚 Guía de Uso
 
 Edita las variables de venta de los minions en `DeluxeMenus/gui_menus/zMinions/minions.yml`:
@@ -164,27 +143,6 @@ This is a configuration for the "AxMinions" add-on. This configuration includes 
 - ✅ Integrated economy (Vault, PlayerPoints, ShopGUIPlus)
 - ✅ Optional charging/fueling system
 - ✅ Duel protection with permissions
-
-## 🚀Installation
-
-### Step 1: Download the plugin
-Download `AxMinions.jar` from BuiltByBit or your trusted source.
-
-### Step 2: Place the Files
-```
-1. Copy AxMinions.jar → plugins/
-2. Copy the AxMinions/Configuration folder → plugins/AxMinions/
-3. Copy the DeluxeMenus folder → plugins/
-```
-
-### Step 3: Language Configuration
-- For **SPANISH**: Copy the files from `AxMinions/Configuration/ESP/`
-- For **ENGLISH**: Copy the files from `AxMinions/Configuration/ENG/`
-
-### Step 4: Restart the Server
-```
-/reload confirm (or restart manually)
-```
 
 ## 📚User Guide
 
